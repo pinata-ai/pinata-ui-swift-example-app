@@ -2,7 +2,7 @@ import PinataUI
 import SwiftUI
 
 enum Screen: Hashable {
-  case wallet, preview
+  case wallet, preview, creditEngine
   case fullShopping(detailsId: String?, detailsType: String?)
 
   var title: String {
@@ -10,6 +10,7 @@ enum Screen: Hashable {
     case .wallet: return "Wallet"
     case .preview: return "Preview"
     case .fullShopping: return "Full Shopping"
+    case .creditEngine: return "Credit Engine"
     }
   }
 }
@@ -35,6 +36,7 @@ struct MainView: View {
               Button("Wallet") { root = .wallet }
               Button("Preview") { root = .preview }
               Button("Full Shopping") { root = .fullShopping(detailsId: nil, detailsType: nil) }
+              Button("Credit Engine") { root = .creditEngine }
               Divider()
               Button("Logout", role: .destructive) { session.logout() }
             } label: {
@@ -76,6 +78,8 @@ struct MainView: View {
         view.detailsType = detailsType
         return configured(view)
       }
+    case .creditEngine:
+      PinataComponent { configured(PinataCreditEngineView()) }
     }
   }
 

@@ -24,6 +24,7 @@ targets:
         CFBundleDisplayName: Pinata UI example
         UILaunchScreen: {}
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCameraUsageDescription: Take a photo of a document to upload it in the credit engine.
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
         PinataClientId: $(PINATA_CLIENT_ID)
