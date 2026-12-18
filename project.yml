@@ -10,7 +10,7 @@ configFiles:
 packages:
   PinataUI:
     url: https://github.com/pinata-ai/pinata-ui-swift
-    from: 0.3.0
+    from: 0.5.0
 targets:
   PinataUIExampleApp:
     type: application
@@ -24,6 +24,7 @@ targets:
         CFBundleDisplayName: Pinata UI example
         UILaunchScreen: {}
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCameraUsageDescription: Take a photo of a document to upload it in the credit engine.
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
         PinataClientId: $(PINATA_CLIENT_ID)
